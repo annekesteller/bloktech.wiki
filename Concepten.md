@@ -42,7 +42,7 @@ Voor een klein onderzoekje ging ik opzoek naar al bestaande sites die zo'n soort
 Ik neem deze functies mee als inspiratie om wellicht later toe te passen op mijn matching website. 
 
 
-### Wireframes 
+## Wireframes 
  
 
 <img src="https://github.com/annekesteller/bloktech/blob/main/images/wireframes.png" width="400" />
