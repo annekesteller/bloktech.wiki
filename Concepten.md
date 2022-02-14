@@ -27,6 +27,10 @@ Ik heb deze keuze gemaakt omdat ik het een duidelijk en een goed idee vond. Aang
 * De gebruiker moet specifiek kunnen zoeken naar een tutor, vak of onderwerp. 
 * De gebruiker moet kunnen inzien wanneer en hoe laat afspraken zijn ingepland. 
 
+## Mijn keus 
+
+Ik heb ervoor gekozen om een aanmeldingsformulier te maken als feature voor deze 5 weken. Dit is een feature wat bij veel websites van pas komt dus lijkt het mij handig om deze vaardigheden te bezitten. 
+
 
 ## Doelgroep 
 
