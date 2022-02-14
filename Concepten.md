@@ -1,0 +1,45 @@
+Mijn idee voor dit project is om een matching programma te maken om tutors en tutees te vinden. De doelgroep waar ik op zal focussen zijn voornamelijk scholieren en mensen die graag bijles willen geven. 
+
+## Job stories:
+
+* Wanneer ik opzoek ben naar een tutor, wil ik specifiek zoeken op een vak of onderwerp, zodat ik de juiste tutor kan vinden om mij te kunnen helpen. 
+  Functie: filteren 
+
+* Wanneer ik mij aanmeld als tutor, wil ik een account aan kunnen maken, zodat ik mijzelf goed kan matchen met een tutee. 
+  Functie: aanmeld formulier. 
+
+* Wanneer ik gematched ben met een student/tutor, wil ik mijn afspraken kunnen zien, zodat ik een goed overzicht heb over wanneer ik een meeting heb.
+  Functie: planning
+
+* Wanneer ik opzoek ben naar een tutor, wil ik via een zoekbalk specifiek opzoek kunnen gaan, zodat ik snel een goede match kan vinden. 
+  Functie: zoekbalk
+
+* Wanneer ik een account heb, wil ik een username en wachtwoord hebben, zodat ik als enige in mijn account kan. 
+  Functie: inlog functie 
+
+## Requirement list
+
+* De gebruiker moet een account aan kunnen maken. 
+* De gebuiker moet zijn/haar gegevens aan kunnen passen.
+* De gebruiker moet kunnen inloggen met een eigen username en wachtwoord. 
+* De gebruiker moet specifiek kunnen zoeken naar een tutor, vak of onderwerp. 
+* De gebruiker moet kunnen inzien wanneer en hoe laat afspraken zijn ingepland. 
+
+
+## Doelgroep 
+
+Voor mijn concept focus ik dus op studenten die graag bijles willen over een bepaald vak of onderwerp en natuurlijk op mensen die die bijlessen willen geven. Dit kunnen studenten, docenten of enthousiaste mensen zijn die graag bijles willen geven. 
+
+ik heb om meer inzicht te krijgen een klein gesprek gehad met een vriendin van mij die ervaring heeft in beide rollen. Ze heeft zelf bijles gehad en geeft momenteel zelf ook bijles aan jongere studenten. Ze gaf hier bij aan dat ze het heel fijn zou vinden als je ze kon zoeken op vak of onderwerp. Verder gaf ze aan dat het aangeven van locatie ook een fijne toevoeging zou zijn aangezien studenten of docenten dan niet ver hoeven te reizen. 
+
+
+## Bestaande websites 
+
+Voor een klein onderzoekje ging ik opzoek naar al bestaande sites die zo'n soort applicatie gebruikte. Ik kwam verschillende sites tegen zoals bijlesnetwerk.nl bijlesaanhuis.nl en lyceo.nl. Alle drie hadden in het algemeen dezelfde opties zoals zoeken op locatie of op een vak. Verder heb ik bij alle drie een aanmeldingformulier gezien waar studenten zich kunnen voorstellen en vertellen waar ze graag hulp bij nodig willen. Ze zijn grotendeels gefocust op de studenten en wat minder op de docenten of particulieren die graag bijles willen geven. Als laatst zag ik dat ze ook de optie gaven om online bijles te geven. 
+
+Ik neem deze functies mee als inspiratie om wellicht later toe te passen op mijn matching website. 
+
+
+Wireframes 
+
+![wireframes](https://github.com/annekesteller/bloktech/blob/main/images/wireframes.png) 
