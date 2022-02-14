@@ -1,5 +1,7 @@
 Mijn idee voor dit project is om een matching programma te maken om tutors en tutees te vinden. De doelgroep waar ik op zal focussen zijn voornamelijk scholieren en mensen die graag bijles willen geven. 
 
+Ik heb deze keuze gemaakt omdat ik het een duidelijk en een goed idee vond. Aangezien er al zulke websites bestaan kan ik goed onderzoek doen om op dit manier goed mijn feature te bouwen. 
+
 ## Job stories:
 
 * Wanneer ik opzoek ben naar een tutor, wil ik specifiek zoeken op een vak of onderwerp, zodat ik de juiste tutor kan vinden om mij te kunnen helpen. 
@@ -40,6 +42,7 @@ Voor een klein onderzoekje ging ik opzoek naar al bestaande sites die zo'n soort
 Ik neem deze functies mee als inspiratie om wellicht later toe te passen op mijn matching website. 
 
 
-Wireframes 
+### Wireframes 
+ 
 
-![wireframes](https://github.com/annekesteller/bloktech/blob/main/images/wireframes.png) 
+<img src="https://github.com/annekesteller/bloktech/blob/main/images/wireframes.png" width="400" />
