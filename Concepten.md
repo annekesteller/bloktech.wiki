@@ -29,7 +29,7 @@ Ik heb deze keuze gemaakt omdat ik het een duidelijk en een goed idee vond. Aang
 
 ## Mijn keus 
 
-Ik heb ervoor gekozen om een aanmeldingsformulier te maken als feature voor deze 5 weken. Dit is een feature wat bij veel websites van pas komt dus lijkt het mij handig om deze vaardigheden te bezitten. 
+Ik heb ervoor gekozen om een aanmeldingsformulier te maken als feature voor deze 5 weken. Dit is een feature wat bij veel websites van pas komt dus lijkt het mij handig om deze vaardigheden te bezitten. Ik ga hierbij focussen op het aanmeld formulier van de studenten. Verder zou ik de mogelijkheid willen aanbieden om je gegevens aan te kunnen passen. 
 
 
 ## Doelgroep 
