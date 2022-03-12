@@ -53,5 +53,4 @@ Ik neem deze functies mee als inspiratie om wellicht later toe te passen op mijn
 
 ## Wireframes 
  
-
-<img src="https://github.com/annekesteller/bloktech/blob/main/images/wireframes.png" width="400" />
+<img src="https://github.com/annekesteller/bloktech/blob/main/static/images/wireframes.png" width=400>
