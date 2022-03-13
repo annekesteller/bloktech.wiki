@@ -2,7 +2,7 @@ Mijn idee voor dit project is om een matching programma te maken om tutors en tu
 
 Ik heb deze keuze gemaakt omdat ik het een duidelijk en een goed idee vond. Aangezien er al zulke websites bestaan kan ik goed onderzoek doen om op dit manier goed mijn feature te bouwen. 
 
-## Job stories:
+## Job stories
 
 * Wanneer ik opzoek ben naar een tutor, wil ik specifiek zoeken op een vak of onderwerp, zodat ik de juiste tutor kan vinden om mij te kunnen helpen. 
   Functie: filteren 
