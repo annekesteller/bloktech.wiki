@@ -41,9 +41,9 @@ Uit deze drie heb ik ESlint gekozen om te downloaden. Deze linter is nu heel bru
 
 ## Bronnen:
 
-https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
-https://stylelint.io 
-https://eslint.org
-https://nextjs.org/docs/basic-features/eslint 
-Https://en.wikipedia.org/wiki/PMD_(software)
-Https://pmd.github.io
+- https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
+- https://stylelint.io 
+- https://eslint.org
+- https://nextjs.org/docs/basic-features/eslint 
+- Https://en.wikipedia.org/wiki/PMD_(software)
+- Https://pmd.github.io
