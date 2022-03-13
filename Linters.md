@@ -6,7 +6,7 @@ Linters worden gebruikt om fouten uit de code te halen. Dit is eigenlijk een ver
 
 De naam zegt het al: deze lint helpt het verbeteren van je CSS. Het checkt je css om zo errors te vermijden. Denk hierbij aan overridden properties of dubbele selectors in je code.  
 
-**De features die Stylelint bevat: **
+**De features die Stylelint bevat:**
 -	Het ondersteund pluggins die je hebt geïnstalleerd voor je editor.
 -	Je kan het Stylelint zo aanpassen naar je eigen voorkeur zodat je gemakkelijk naar je eigen wensen te werk kan gaan. 
 -	Fixed problemen automatisch waar het mogelijk is.
@@ -17,7 +17,7 @@ De naam zegt het al: deze lint helpt het verbeteren van je CSS. Het checkt je cs
 
 Eslint is een linter die wordt gebruikt voor Javascript-code. De linter gebruikt een bepaalde regels waardoor fouten en bad practices uit de code wordt gehaald. Deze regels kun je uiteraard uit en weer aanzetten om zo naar eigen wensen te werk kunnen gaan. 
 
-**De features die Eslint bevat:**
+__De features die Eslint bevat:__
 
 -	Heeft standaardregels van JS waardoor het spotten van fouten gemakkelijker gaat. 
 -	Jij kan zelf de linter helemaal aanpassen naar je eigen voorkeur.
@@ -29,7 +29,7 @@ Eslint is een linter die wordt gebruikt voor Javascript-code. De linter gebruikt
 PMD  is een code analyzer die het spotten van fouten in je code gemakkelijker maakt. Deze linter kan gebruikt worden door onder andere JavaScript en Java. PMD helpt de gebruiker inefficiënte code en slechte programmeer gedrag tegen te gaan. 
 
 
-**De features die PMD bevat: **
+**De features die PMD bevat:**
 -	Je kan custom regels aanmaken. Hierdoor kan je PMD zo gebruiken naar je eigen wensen. 
 -	Het spot ongebruikte variabelen in je code. 
 -	Spot onnodige objects in de code. 
