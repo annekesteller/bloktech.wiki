@@ -13,5 +13,5 @@
 
 * [Mijn git strategie ](https://github.com/annekesteller/bloktech/wiki/Configuration#mijn-git-strategie)
 * [Text editors ](https://github.com/annekesteller/bloktech/wiki/Text-Editors)
-* VS code extensions 
+* [VS code extentions ](https://github.com/annekesteller/bloktech/wiki/VS-code-extensions)
 * [Linters](https://github.com/annekesteller/bloktech/wiki/Linters)
