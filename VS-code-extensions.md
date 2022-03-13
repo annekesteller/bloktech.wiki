@@ -6,13 +6,13 @@ In mijn text editor onderzoek heb ik al benoemd dat de editor een groot assortim
 
 Met zoveel verschillende mapjes en bestaanden is het moeilijk om makkelijk overzicht te houden aangezien alles op elkaar lijkt. Met deze extentions kun icoontjes installeren waardoor je beter het verschil tussen kan zien. 
 
+<img src="https://github.com/annekesteller/bloktech/blob/main/static/images/icon%20theme.png" width=500>
 
 ## Colorize 
 
 Colorize is een tool die wordt toegepast op je CSS. Wanneer kleuren gaat gebruiken is het moeilijk om ze vanuit je code te visualiseren. Met deze extention worden de kleuren gemarkeerd in de kleur die benoemd wordt in de code. 
 
-
-
+<img src="https://github.com/annekesteller/bloktech/blob/main/static/images/Colorize.png" width=500>
 
 ## Better Comments
 
@@ -24,5 +24,6 @@ Met deze extention wordt het onderscheiden van je comments gemakkelijker. Door m
 Met een grote en lange code kan het vervelend zijn om kleine stukjes van je code te moeten testen. Met deze extention kan je in de editor het stukje code selecteren en ervoor kiezen om alleen dat stukje te runnen. Hierdoor kan je gemakkelijk tijdens grote projecten te werk gaan. Verder zijn errors makkelijker te ontwijken als je steeds kleinere delen van je code test. 
 
  
+## Peacock
 
 Vooral als je met verschillende talen tegelijk bezig bent komt het vaak voor je dat je meerdere VS code tabs open hebt staan. Met Peacock kun je ze gemakkelijk onderscheiden door middel van verschillende kleuren. Hierdoor creëer je meer overzicht tijdens je werk en is het werken met meerdere tabs makkelijker om te onderhouden.  
