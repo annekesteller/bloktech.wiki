@@ -16,6 +16,6 @@
 * [VS code extentions ](https://github.com/annekesteller/bloktech/wiki/VS-code-extensions)
 * [Linters](https://github.com/annekesteller/bloktech/wiki/Linters)
 
-## server-side 
+## Server-side 
 
 * [Template engine](https://github.com/annekesteller/bloktech/wiki/Template-Engine)
