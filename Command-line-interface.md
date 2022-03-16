@@ -33,3 +33,9 @@ git add | Hiermee voeg je wijzigingen doorgeven aan de volgende commit
 git commit -m “” | Hierdoor sla je wijzigingen op en kun je een klein berichtje er aan toevoegen om bijv je zelf te kunnen herinneren wat je hebt gewijzigd of toegevoegd. 
 git push | met deze command stuur je je commit naar github 
 git pull | deze command haalt updates op van Github 
+
+__Bronnen:__
+
+https://www.comms-express.com/infozone/article/command-line-interface/
+https://www.w3schools.com/whatis/whatis_cli.asp
+https://innov8ion.nl/blog/wat-is-een-command-line-interface-en-waarom-heb-ik-er-een-nodig-2/
