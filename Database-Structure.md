@@ -9,4 +9,6 @@ In mijn feature is een database daarom ook cruciaal om het te laten werken. Voor
 
 Ik heb met een stukje code ervoor gezorgd dat alle data van het ingevulde formulier in mijn database komt. Als het binnenkomt zal elke gebruiker in de database een eigen _id nummer krijgen zodat ik dan de data kan onderscheiden. Dit zal dus ook als datatype number terug te zien zijn in de database. De rest van het formulier zal als een string weergeven worden behalve de input van telefoonnummer, dit zal ook als een number te zien zijn in de database.  Hieronder is een afbeelding te vinden die het proces van applicatie tot database duidelijker maakt. 
 
+![database](https://github.com/annekesteller/bloktech/blob/main/static/images/database2.jpg)
+
 
