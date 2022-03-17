@@ -21,6 +21,7 @@
 ## Server-side 
 
 * [Template engine](https://github.com/annekesteller/bloktech/wiki/Template-Engine)
+* [Database structure](https://github.com/annekesteller/bloktech/wiki/Database-Structure)
 
 ## Client-side 
 
