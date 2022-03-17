@@ -14,6 +14,7 @@ Ik heb met een stukje code ervoor gezorgd dat alle data van het ingevulde formul
 Bronnen:
 
 https://www.guru99.com/introduction-to-database-sql.html
+
 https://www.oracle.com/nl/database/what-is-database/
 
 
