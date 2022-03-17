@@ -11,4 +11,10 @@ Ik heb met een stukje code ervoor gezorgd dat alle data van het ingevulde formul
 
 ![database](https://github.com/annekesteller/bloktech/blob/main/static/images/database2.jpg)
 
+Bronnen:
+
+https://www.guru99.com/introduction-to-database-sql.html
+https://www.oracle.com/nl/database/what-is-database/
+
+
 
