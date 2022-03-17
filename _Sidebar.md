@@ -15,6 +15,8 @@
 * [Text editors ](https://github.com/annekesteller/bloktech/wiki/Text-Editors)
 * [VS code extentions ](https://github.com/annekesteller/bloktech/wiki/VS-code-extensions)
 * [Linters](https://github.com/annekesteller/bloktech/wiki/Linters)
+* [CLI](https://github.com/annekesteller/bloktech/wiki/Command-line-interface)
+* [Deployment](https://github.com/annekesteller/bloktech/wiki/Deployment)
 
 ## Server-side 
 
