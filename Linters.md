@@ -35,8 +35,7 @@ PMD  is een code analyzer die het spotten van fouten in je code gemakkelijker ma
 -	Spot onnodige objects in de code. 
 
 
-Uit deze drie heb ik ESlint gekozen om te downloaden. Deze linter is nu heel bruikbaar omdat wij natuurlijk nu volop bezig zijn met JavaScript. Met deze linter kan ik fouten en ook nog bad practices eruit halen. Daarnaast is het nog helemaal customizable waardoor ik Eslint helemaal naar mijn eigen wensen kan gebruiken. Met Eslint kan ik dus gemakkelijker mijn JavaScript typen en verbeter ik de kwaliteit van mijn code. 
-
+Uit deze drie heb ik ESlint gekozen om te downloaden. Deze linter is nu heel bruikbaar omdat wij natuurlijk nu volop bezig zijn met JavaScript. Met deze linter kan ik fouten en ook nog bad practices eruit halen. Daarnaast is het nog helemaal customizable waardoor ik Eslint helemaal naar mijn eigen wensen kan gebruiken. Dit heeft PMD naar mijn gevoel wat minder. Je kan natuurlijk je eigen custom regels maken maar er is geen mogelijkheid om de functies van PMD zelf helemaal aan te passen. Voor deze reden zal ik dus ESlint gaan gebruiken voor mijn applicatie wat zal zorgen dat ik gemakkelijker mijn JavaScript kan typen en dat de kwaliteit van mijn code wordt geoptimaliseerd. 
 
 
 ## Bronnen:
