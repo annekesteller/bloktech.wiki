@@ -26,4 +26,4 @@
 ## Client-side 
 
 * [API](https://github.com/annekesteller/bloktech/wiki/API'S)
-* Progressive enhancement 
+* [Progressive Enhancement](https://github.com/annekesteller/bloktech/wiki/Progressive-Enhancement)
