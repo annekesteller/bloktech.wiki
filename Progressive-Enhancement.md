@@ -26,6 +26,15 @@ Voor mijn CSS wil ik meerdere fonts toepassen zodat de default font niet wordt g
 
 In mijn HTML heb ik een checkbox staan om daarmee akkoord te gaan met de algemene voorwaarden. Met JavaScript wil ik ervoor zorgen dat deze aangevinkt moet zijn om het formulier te kunnen sturen. Daarnaast wil ik goede feedback teruggeven als het niet aangevinkt is. 
 
+## Mijn eigen uitwerking 
+
+** Web fonts en responsiveness 
+
+Wat ik hier boven in my onderzoek al hebt benoemd is dat het gebruik van backup fonts en het maken van een responsive design een vorm is van PE. Dit heb ik dus uiteraard ook toegepast op mijn eigen code. 
+
+
+
+
 
 Bronnen:
 
