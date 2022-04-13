@@ -28,9 +28,35 @@ In mijn HTML heb ik een checkbox staan om daarmee akkoord te gaan met de algemen
 
 ## Mijn eigen uitwerking 
 
-** Web fonts en responsiveness 
+**Web fonts en responsiveness**
 
 Wat ik hier boven in my onderzoek al hebt benoemd is dat het gebruik van backup fonts en het maken van een responsive design een vorm is van PE. Dit heb ik dus uiteraard ook toegepast op mijn eigen code. 
+
+<img src="https://github.com/annekesteller/bloktech/blob/main/static/images/font%20voorbeeld.png" width=600px>
+
+Je kan hier zien dat ik meerdere fonts heb gebruikt. Er wordt uiteraard altijd een default font laten zien maar met dit stukje code heb ik de stylinng voor vele apparaten kunnen verbeteren doormiddel van het gebruik van een bijpassende font. Als deze font niet gedownload kan worden dan zal de browser de eerst volgende font gebruiken. 
+
+<img src="https://github.com/annekesteller/bloktech/blob/main/static/images/responsiveness.png" width=400px> 
+
+
+Doormiddel van responsive code heb ik ervoor gezorgd dat mijn applicatie ook gebruikt kan worden voor telefoon gebruikers. Dit verbeterd de gebruiksvriendelijkheid en zorgt ervoor dat er geen complete andere code geschreven moet worden om de applicatie te kunnen gebruiken.
+
+
+**JavaScript** 
+
+Voor mijn client-side JavaScript heb ik ervoor gezorgd dat je de algemene voorwaarden button heb moeten aangevinkt om het formulier te kunnen versturen. Dit kan je natuurlijk al met HTML doen met de attribute required maar met JavaScript heb ik deze ervaring wat verbeterd.
+
+<img src="https://github.com/annekesteller/bloktech/blob/main/static/images/required.png" width = 700px> 
+
+<img src="https://github.com/annekesteller/bloktech/blob/main/static/images/formulier%20.png" width = 700px>
+ 
+
+Als de checkbox niet is aangevinkt dan krijgt de gebruiker feedback terug dat ze het moet hebben aangevinkt om door te kunnen gaan. Dit gedaan doormiddel van het toevoegen van een classlist en een if/else statement. Ik heb als eerst de required attribute die ik in de HTMl heb gezet weggehaald anders zal de code het niet doen. Als de checkbox is aangevinkt zal de user doorgestuurd worden naar de account pagina. In elk ander geval dus in deze situatie als het niet is aangevinkt, zal de gebruiker feedback op het scherm zien zodat hij weet dat het aanvinken van de algemene voorwaarden verplicht is. 
+
+
+
+
+
 
 
 
